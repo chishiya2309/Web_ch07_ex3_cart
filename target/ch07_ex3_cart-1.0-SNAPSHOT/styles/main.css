@@ -1,0 +1,322 @@
+/* Reset cơ bản */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body { 
+    font-family: 'Roboto', sans-serif; 
+    font-size: 16px;
+    color: #333;
+    background-color: #f4f7f6; 
+    line-height: 1.6;
+}
+
+/* Layout Container */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Header Styles */
+.page-header {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+h1 {      
+    font-size: 2.5rem;
+    color: #2c3e50;
+    font-weight: 700;
+    margin-bottom: 5px;   
+}
+
+.subtitle {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+}
+
+/* Table Styles */
+.table-wrapper {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); 
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+th {
+    background-color: #3498db; 
+    color: #fff;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 15px 20px;
+    font-size: 0.9rem;
+    border: none;
+}
+
+/* Body Table */
+td {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee; 
+    vertical-align: middle;
+}
+
+/* Xóa đường kẻ ở dòng cuối cùng */
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Hiệu ứng Zebra (sọc) và Hover */
+tr:nth-child(even) {
+    background-color: #f9fbfc;
+}
+
+tr:hover {
+    background-color: #eaf2f8; /* Highlight khi di chuột vào dòng */
+    transition: background-color 0.2s ease;
+}
+
+/* Text Alignment Helpers */
+.right {
+    text-align: right;
+}
+
+.center {
+    text-align: center;
+}
+
+/* Typography chi tiết */
+.product-name {
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+.price {
+    font-weight: 700;
+    color: #e74c3c; /* Màu đỏ nhẹ cho giá tiền để nổi bật */
+    width: 100px;
+}
+
+/* Button Styling (Quan trọng nhất cho UX) */
+.btn-add {
+    background-color: #27ae60; /* Màu xanh lá - Action color */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px; /* Bo tròn nút */
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(39, 174, 96, 0.3);
+}
+
+.btn-add:hover {
+    background-color: #219150;
+    transform: translateY(-2px); /* Nút nảy lên nhẹ khi hover */
+    box-shadow: 0 4px 8px rgba(39, 174, 96, 0.4);
+}
+
+.btn-add:active {
+    transform: translateY(0);
+}
+
+/* --- Các style bổ sung cho trang Cart --- */
+
+/* Cột số lượng & Form */
+.qty-column {
+    width: 120px;
+}
+
+.qty-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.qty-input {
+    width: 50px;
+    padding: 5px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+/* Nút Update nhỏ (hình icon xoay) */
+.btn-update {
+    background: #3498db;
+    color: white;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.btn-update:hover {
+    background: #2980b9;
+}
+
+/* Giá tổng thành tiền (đậm hơn giá thường) */
+.total-price {
+    font-weight: 800;
+    color: #c0392b;
+}
+
+/* Nút Xóa (Remove) */
+.btn-remove {
+    display: inline-block;
+    padding: 6px 12px;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: all 0.2s;
+}
+
+.btn-remove:hover {
+    background-color: #e74c3c;
+    color: white;
+}
+
+/* Thông báo giỏ hàng trống */
+.empty-cart-msg {
+    padding: 40px;
+    font-style: italic;
+    color: #7f8c8d;
+}
+
+/* Dòng chú thích nhỏ */
+.help-text {
+    font-size: 0.85rem;
+    color: #95a5a6;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+/* Layout cho nút điều hướng dưới cùng (Cart Actions) */
+.cart-actions {
+    display: flex;
+    justify-content: space-between; /* Đẩy 2 nút về 2 phía */
+    align-items: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 2px solid #eee;
+}
+
+/* Nút Chính: Checkout (To, Xanh lá) */
+.btn-primary {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(39, 174, 96, 0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #219150;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(39, 174, 96, 0.4);
+}
+
+/* Nút Phụ: Continue Shopping (Xám, Nhỏ hơn) */
+.btn-secondary {
+    background-color: transparent;
+    color: #7f8c8d;
+    border: 2px solid #bdc3c7;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+    border-color: #34495e;
+    color: #34495e;
+}
+
+/* --- Styles cho trang Checkout / Thông báo --- */
+
+/* Căn giữa nội dung trang Checkout */
+.status-card {
+    background: white;
+    max-width: 600px;
+    margin: 60px auto; /* Căn giữa theo chiều ngang, cách trên 60px */
+    padding: 50px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Đổ bóng nhẹ tạo chiều sâu */
+    text-align: center;
+}
+
+/* Icon wrapper */
+.icon-wrapper {
+    margin-bottom: 20px;
+    display: inline-block;
+    padding: 20px;
+    background-color: #fef5e7; /* Màu nền vàng nhạt cho icon */
+    border-radius: 50%;
+}
+
+.icon-wrapper svg {
+    display: block;
+    margin: 0 auto;
+}
+
+/* Typography cho trang status */
+.status-card h1 {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.status-message {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+/* Khu vực nút bấm */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* Khoảng cách giữa 2 nút */
+    flex-wrap: wrap; /* Xuống dòng nếu màn hình quá nhỏ */
+}
+
+/* Tinh chỉnh lại nút cho phù hợp bối cảnh này */
+.status-card .btn-primary {
+    padding: 12px 25px;
+    font-size: 1rem;
+}
+
+.status-card .btn-secondary {
+    padding: 12px 25px;
+    font-size: 1rem;
+}
