@@ -64,7 +64,7 @@
 
     <div class="cart-actions">
         <div class="action-left">
-            <form action="" method="post">
+            <form action="cart" method="post">
                 <input type="hidden" name="action" value="shop">
                 <input type="submit" value="← Continue Shopping" class="btn-secondary">
             </form>
